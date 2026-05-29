@@ -45,7 +45,7 @@ experimentation_task/
 	 ```sh
 	 source .venv/bin/activate
 	 ```
-  Activate in Windows:
+   Activate in Windows:
 	 ```sh
 	 .venv\Scripts\Activate.ps1
 	 ```
