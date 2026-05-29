@@ -22,7 +22,6 @@ experimentation_task/
 ├── shipping_rates.py      # Shipping rates for carriers and sizes
 ├── utils.py               # Utility functions (input reading, validation)
 ├── input.txt              # Example input file
-├── expected_output.txt    # Example expected output
 ├── test/                  # Unit tests and test input files
 └── README.md              # Project documentation
 ```
