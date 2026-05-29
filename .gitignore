@@ -1,0 +1,13 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Testing caches
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Editor specific settings
+.vscode/
+.DS_Store
